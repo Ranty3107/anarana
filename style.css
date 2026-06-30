@@ -1,0 +1,33 @@
+.box {
+    width: 150px;
+    height: 150px;
+    border: 2px solid black;
+    margin: 10px;
+}
+
+.static {
+    position: static; /* Le comportement par défaut */
+    background-color: lightgray;
+}
+
+.relative {
+    position: relative;
+    top: 20px; /* Se déplace par rapport à sa position d'origine */
+    left: 20px;
+    background-color: lightblue;
+}
+
+.absolute {
+    position: absolute;
+    top: 50px;
+    right: 50px;
+    background-color: lightcoral;
+}
+
+.fixed {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    background-color: lightgreen;
+}
+span{color: blueviolet;}
